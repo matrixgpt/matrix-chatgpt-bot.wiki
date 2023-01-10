@@ -8,5 +8,5 @@
 6. Once the build passes you can go ahead and merge that pull request (do not merge if the build hangs or doesn't run successfully).
 7. Further testing should be carried out on the code now on `main`.
 8. If further testing results in no issues then we can roll a new release.
-9. Make sure the release uses `vX.X.X` style tags and the title of the release should be `v.X.X.X` (where X is the version number). Don't forget to update `package.json` file with the new version number before tagging.
+9. Make sure the release uses `vX.X.X` style tags and the title of the release should be `v.X.X.X` (where X is the version number). Don't forget to update `package.json` file with the new version number of the release before tagging.
 10. Once the build completes we should try pulling the Docker container.
