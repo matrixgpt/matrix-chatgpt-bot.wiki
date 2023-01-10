@@ -1,7 +1,7 @@
 ## How to update unofficial ChatGPT Wrapper
 
 1. First we need to check there aren't any breaking changes, these will be listed in the release notes of [chatgpt-api](https://github.com/transitive-bullshit/chatgpt-api/releases).
-2. If you see something that might cause us issues please come to the chat room to discuss before merging. This could be something like a change in minor version number (remember major.minor.patch e.g. 1.2.1) or a warning in the release notes. Make sure to check all versions between our currently used version and the latest upstream release.
+2. If you see something that might cause issues please come to the chat room to discuss before merging. This could be something like changes in minor version number (major.minor.patch e.g. 1.2.1) or a warning in the release notes. Make sure to check all versions between our currently used version and the latest upstream release.
 3. If you see no issues check in pull requests to see if Dependabot has added a pull request updating [chatgpt-api].
 4. If there is no pull request created you are going to need to [manually trigger Dependabot]().
 5. Once a pull request has been created the build will take between 2 and 20 minutes. Check back to see if Github Actions passed for that pull request. You can use this time to test the new release.
